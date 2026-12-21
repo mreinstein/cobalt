@@ -33,7 +33,18 @@ export async function init(ctx, viewportWidth, viewportHeight) {
         device = await adapter.requestDevice({
             requiredFeatures: ['texture-component-swizzle'],
         })
-        context = gpu.renderGPUDeviceToWindow({ device, window: ctx.sdlWindow })
+
+        // the default presentMode is 'fifo', which is supported across all platforms but has the unfortunate
+        // side effect of blocking when the window is un-minized but fully obscured.
+        //
+        // see https://github.com/kmamal/gpu/issues/4 for more details
+        //
+        // unclear if mailbox or immediate is better here. I think immediate is more widely supported but maybe suffers screentear
+        context = gpu.renderGPUDeviceToWindow({
+            device,
+            window: ctx.sdlWindow,
+            presentMode: 'immediate',
+        })
 
         // gpu module doesn't expose these globals to node namespace so manually wire them up
         global.GPUBufferUsage = gpu.GPUBufferUsage
