@@ -1,3 +1,8 @@
+# 0.13.0
+* convert to text imports for .wgsl
+* change presentMode from 'fifo' to 'immediate'
+
+
 # 0.12.0
 * modify bloom node to use setImmediates (aka push constants)
 

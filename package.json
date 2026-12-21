@@ -1,6 +1,6 @@
 {
   "name": "@footgun/cobalt",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "type": "module",
   "main": "bundle.js",
   "description": "A 2D WebGpu renderer",
