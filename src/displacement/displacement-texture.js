@@ -1,4 +1,4 @@
-import displacementWGSL from './displacement.wgsl'
+import displacementWGSL from './displacement.wgsl' with { type: 'text' }
 import * as wgpuMatrix from 'wgpu-matrix'
 
 class DisplacementTexture {

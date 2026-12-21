@@ -1,5 +1,5 @@
 import getPreferredFormat from '../get-preferred-format.js'
-import blitWGSL from './fb-blit.wgsl'
+import blitWGSL from './fb-blit.wgsl' with { type: 'text' }
 
 // blit a source texture into a destination texture
 

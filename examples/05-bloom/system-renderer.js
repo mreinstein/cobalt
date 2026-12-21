@@ -1,4 +1,4 @@
-import * as Cobalt from '../../bundle.js'
+import * as Cobalt from '@footgun/cobalt'
 import Global        from './Global.js'
 import ECS         from 'ecs'
 

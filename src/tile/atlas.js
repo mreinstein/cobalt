@@ -2,7 +2,7 @@ import round from 'round-half-up-symmetric'
 import createTextureFromBuffer from '../create-texture-from-buffer.js'
 import createTextureFromUrl from '../create-texture-from-url.js'
 import getPreferredFormat from '../get-preferred-format.js'
-import tileWGSL from './tile.wgsl'
+import tileWGSL from './tile.wgsl' with { type: 'text' }
 
 const _buf = new Float32Array(8) //(136)  // tile instance data stored in a UBO
 

@@ -1,7 +1,7 @@
 import round from 'round-half-up-symmetric'
 import { mat4, vec3 } from 'wgpu-matrix'
 import * as publicAPI from './public-api.js'
-import spriteWGSL from './sprite.wgsl'
+import spriteWGSL from './sprite.wgsl' with { type: 'text' }
 
 // temporary variables, allocated once to avoid garbage collection
 const _tmpVec3 = vec3.create(0, 0, 0)

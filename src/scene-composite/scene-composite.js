@@ -1,5 +1,5 @@
 import getPreferredFormat from '../get-preferred-format.js'
-import sceneCompositeWGSL from './scene-composite.wgsl'
+import sceneCompositeWGSL from './scene-composite.wgsl' with { type: 'text' }
 
 /**
  * Refs:

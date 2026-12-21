@@ -1,4 +1,3 @@
-import * as Cobalt         from '../../bundle.js'
 import animationComponent  from './component-animation.js'
 import transformComponent  from './component-transform.js'
 import ECS from 'ecs'

@@ -1,11 +1,11 @@
-import * as Cobalt       from '../../bundle.js'
+import * as Cobalt       from '../../src/cobalt.js'
 import sdl               from '@kmamal/sdl'
 import gpu               from '@kmamal/gpu'
 import { PNG }           from 'pngjs'
 import fs                from 'node:fs'
 import path              from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { vec3, vec4 }    from 'wgpu-matrix'
+import { vec2, vec4 }    from 'wgpu-matrix'
 
 
 const __dirname = fileURLToPath(new URL('.', import.meta.url))
@@ -71,20 +71,22 @@ async function main () {
 
     
     const overlayNode = await Cobalt.initNode(c, {
-        type: 'cobalt:overlay',
+        type: 'cobalt:sprite',
         refs: {
             // key is the var name defined in this node
             // value is the var name in the cobalt resources dictionary
             spritesheet: spritesheet,
             color: 'FRAME_TEXTURE_VIEW',
         },
-        options: { }
+        options: {
+            isScreenSpace: true,
+        }
     })
     
     // test sprites
     overlayNode.addSprite('health-0.png',  // name
                            [ 20, 20 ],     // position
-                           vec3.create(1, 1, 1),
+                           vec2.create(1, 1),
                            vec4.create(0, 0, 0, 0),  // tint
                            1.0, // opacity
                            0,  // rotation
@@ -93,7 +95,7 @@ async function main () {
 
     overlayNode.addSprite('health-0.png',  // name
                            [ 420, 220 ],     // position
-                           vec3.create(1, 1, 1),
+                           vec2.create(1, 1),
                            vec4.create(0, 0, 0, 0),  // tint
                            1.0, // opacity
                            0,  // rotation

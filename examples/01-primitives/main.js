@@ -1,5 +1,5 @@
 import Global           from './Global.js'
-import * as Cobalt      from '../../bundle.js'
+import * as Cobalt      from '@footgun/cobalt'
 import constants        from './constants.js'
 import dat              from 'dat.gui'
 import debounce         from 'lodash.debounce'

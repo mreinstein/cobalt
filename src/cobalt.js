@@ -123,7 +123,7 @@ export function defineNode(c, nodeDefinition) {
 export async function initNode(c, nodeData) {
     const nodeDef = c.nodeDefs[nodeData?.type]
 
-    if (!nodeDef) throw new Error(`Can't initialize a new node missing a type.`)
+    if (!nodeDef) throw new Error(`Can't initialize node: unknown type "${nodeData?.type}".`)
 
     const node = {
         type: nodeData.type,

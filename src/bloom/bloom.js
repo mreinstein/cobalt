@@ -1,5 +1,5 @@
 import createTexture from '../create-texture.js'
-import bloomWGSL from './bloom.wgsl'
+import bloomWGSL from './bloom.wgsl' with { type: 'text' }
 
 // ported from https://github.com/rledrin/WebGPU-Bloom
 

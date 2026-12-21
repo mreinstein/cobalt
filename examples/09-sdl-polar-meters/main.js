@@ -1,4 +1,4 @@
-import * as Cobalt from '../../bundle.js'
+import * as Cobalt from '../../src/cobalt.js'
 import sdl         from '@kmamal/sdl'
 import gpu         from '@kmamal/gpu'
 import { vec2 }    from 'wgpu-matrix'

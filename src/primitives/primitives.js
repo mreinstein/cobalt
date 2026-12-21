@@ -2,7 +2,7 @@ import round from 'round-half-up-symmetric'
 import { mat3, mat4, vec2, vec3 } from 'wgpu-matrix'
 import getPreferredFormat from '../get-preferred-format.js'
 import { FLOAT32S_PER_SPRITE } from './constants.js'
-import primitivesWGSL from './primitives.wgsl'
+import primitivesWGSL from './primitives.wgsl' with { type: 'text' }
 import publicAPI from './public-api.js'
 
 // a graphics primitives renderer (lines, boxes, etc.)
